@@ -1,7 +1,7 @@
 # Nicholas Garcia
 
 I am a Lecturer in Information Systems at the National University of Singapore and a
-Co-Director of the NUS FinTech Lab.
+Deputy Director of the NUS FinTech Lab.
 
 My work centers on AI governance, digital transformation, and emerging technology
 management. I am interested in the practical frameworks, tools, and capabilities that help
